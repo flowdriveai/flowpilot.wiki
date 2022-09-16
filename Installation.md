@@ -134,7 +134,7 @@ termux-usb -l
 ```
 
 ### Limitations when using non-rooted phone: 
- - You cannot flash panda from phone directly, you'd need to fetch this [panda repo](https://github.com/MankaranSingh/panda) on a device with root and usb access, build it and run `./board/flash.sh`.
+ - You cannot flash panda from phone directly, you'd need to fetch this [panda repo](https://github.com/flowdriveai/panda) on a device with root and usb access, build it and run `./board/flash.sh`.
  
  - You'd need to grant usb access permisson from a pop-up box that opens up everytime you reconnect panda and run flow-pilot.
 
