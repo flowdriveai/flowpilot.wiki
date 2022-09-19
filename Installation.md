@@ -69,8 +69,8 @@ open termux.
     ```bash
     apt install git
     cd ~/
-    git clone https://gitlab.com/selfdrive/flow-pilot.git
-    cd flow-pilot
+    git clone https://github.com/flowdriveai/flowpilot.git
+    cd flowpilot
     git submodule update --init
     ```
 
