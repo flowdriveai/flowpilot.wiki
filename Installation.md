@@ -99,12 +99,12 @@ Setting up flowpilot will require you to have access to a desktop computer with 
 Flowpilot apk can be installed with adb from a desktop computer. 
 
 - Install adb on your dektop computer. 
-	```bash
-        # for ubuntu
-	sudo apt-get install android-tools-adb
+    ```bash
+    # for ubuntu
+    sudo apt-get install android-tools-adb
 
-        # for windows, you can manually download android sdk tools from https://developer.android.com/studio/releases/platform-tools
-	```
+    # for windows, you can manually download android sdk tools from https://developer.android.com/studio/releases/platform-tools
+    ```
 - Download flowpilot apk from [releases](https://github.com/flowdriveai/flowpilot/releases) page on your pc. 
 - Enable `developer options` in your android phone.
 - Finally, conect your phone to PC and run
