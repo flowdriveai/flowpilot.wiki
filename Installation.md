@@ -5,7 +5,7 @@ In case of any issues, please report them in #installation-help channel of flowp
 
 Setting up flowpilot will require you to have access to a desktop computer with ubuntu installed on it and a snapdragon based android phone. Installation consists of three parts:
  - Part 1: Setting up the the flowpilot environment in termux app.
- -  Part 2: Installing the core flowpilot apk on your phone.
+ - Part 2: Installing the core flowpilot apk on your phone.
  - Part 3: Setting up panda.
 
 ## Part 1 (Setting up termux)
@@ -35,7 +35,8 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     ``` 
 
 - Setup ubuntu proot in termux
-    ```bash
+    ```bash 
+    pkg upgrade
     termux-setup-storage
     pkg install proot-distro termux-api
     proot-distro install ubuntu
@@ -75,11 +76,18 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     # It might be possible that after following the commands given above, `python -V`
     # still does not return 3.9.x. In that case, execute another shell or just logout and login into termux again.
     ```
+ - get flow-pilot
+      ```bash
+      cd ~/
+      git clone https://github.com/flowdriveai/flowpilot.git
+      cd flowpilot
+      git submodule update --init
+      ```
  - get dependencies
-	```bash
-	 cd flowpilot
-	 ./get_dependencies.sh
-	```
+    ```bash
+    cd flowpilot
+    ./get_dependencies.sh
+    ```
 
  - Build
     ```bash
@@ -96,10 +104,6 @@ Flowpilot apk can be installed with adb from a desktop computer.
 	```
 - Download flowpilot apk from [releases](https://github.com/flowdriveai/flowpilot/releases) page on your pc. 
 - Enable `developer options` in your android phone.
-- On your deskrtop pc, install adb. 
-	```bash
-	sudo apt-get install android-tools-adb
-	```
 - Finally, conect your phone to PC and run
 	```bash
 	adb install flowpiot-release-v0.x.x.apk
