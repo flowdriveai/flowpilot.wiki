@@ -3,7 +3,7 @@ Flowpilot can be installed either on a snapdragon based android phone (non-roote
 In case of any issues, please report them in #installation-help channel of flowpilot [discord](https://discord.com/invite/APJaQR9nhz).
 # Installation for android:
 
-Setting up flowpilot will require you to have access to a desktop computer with ubuntu installed on it and a snapdragon based android phone. Installation consists of three parts:
+Setting up flowpilot will require you to have access to a desktop computer with linux/windows installed on it and a snapdragon based android phone. Installation consists of three parts:
  - Part 1: Setting up the the flowpilot environment in termux app.
  - Part 2: Installing the core flowpilot apk on your phone.
  - Part 3: Setting up panda.
@@ -30,7 +30,7 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     # Start ssh server in termux 
     sshd
 
-    # Now from your desktop, you can run to ssh into your device.
+    # Now install openSSH on your desktop and ssh into your phone. 
     ssh -p 8022 username@ip-addr
     ``` 
 
@@ -100,7 +100,10 @@ Flowpilot apk can be installed with adb from a desktop computer.
 
 - Install adb on your dektop computer. 
 	```bash
+        # for ubuntu
 	sudo apt-get install android-tools-adb
+
+        # for windows, you can manually download android sdk tools from https://developer.android.com/studio/releases/platform-tools
 	```
 - Download flowpilot apk from [releases](https://github.com/flowdriveai/flowpilot/releases) page on your pc. 
 - Enable `developer options` in your android phone.
