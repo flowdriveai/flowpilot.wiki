@@ -49,6 +49,7 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     ```bash
     proot-distro login ubuntu
     apt update
+    apt install sudo
     ```
 
  - work-around for using pip on termux proot.
