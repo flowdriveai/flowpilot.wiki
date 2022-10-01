@@ -132,6 +132,9 @@ These steps are tested on ubuntu.
 	mkdir -p ~/Android/Sdk/cmdline-tools/latest
 	mv cmdline-tools/* ~/Android/Sdk/cmdline-tools/latest/
 	rm -rf cmdline-tools
+    echo 'export ANDROID_SDK_ROOT=$HOME/Android/Sdk' > ~/.bashrc
+    echo 'export PATH=$PATH:$HOME/Android/Sdk/cmdline-tools/latest/bin' > ~/.bashrc
+    source ~/.bashrc
 	sdkmanager --install "platform-tools"
 	sdkmanager --install "build-tools;32.0.0"
 	```
