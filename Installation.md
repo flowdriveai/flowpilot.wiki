@@ -43,7 +43,7 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     ```
 - Make proot default
     ```bash
-    echo 'proot-distro login ubuntu' > ~/.bashrc
+    echo 'proot-distro login ubuntu' >> ~/.bashrc
     ```
 - Now finally login to proot
     ```bash
@@ -132,8 +132,8 @@ These steps are tested on ubuntu.
 	mkdir -p ~/Android/Sdk/cmdline-tools/latest
 	mv cmdline-tools/* ~/Android/Sdk/cmdline-tools/latest/
 	rm -rf cmdline-tools
-    echo 'export ANDROID_SDK_ROOT=$HOME/Android/Sdk' > ~/.bashrc
-    echo 'export PATH=$PATH:$HOME/Android/Sdk/cmdline-tools/latest/bin' > ~/.bashrc
+    echo 'export ANDROID_SDK_ROOT=$HOME/Android/Sdk' >> ~/.bashrc
+    echo 'export PATH=$PATH:$HOME/Android/Sdk/cmdline-tools/latest/bin' >> ~/.bashrc
     source ~/.bashrc
 	sdkmanager --install "platform-tools"
 	sdkmanager --install "build-tools;32.0.0"
