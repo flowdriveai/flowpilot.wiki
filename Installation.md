@@ -11,6 +11,8 @@ Setting up flowpilot will require you to have access to a desktop computer with 
 ## Part 1 (Setting up termux)
 - Install termux app from fdroid on android. [Download](https://f-droid.org/repo/com.termux_118.apk) and open termux.
 
+- If further `pkg` commands error out: first make sure that date-time on your device is set correctly, secondly, try switching to a different termux repo by using `termux-change-repo` command. 
+
 - (Optional) SSH into device for a better experience. In termux shell, type. SSH will allow you to type commands on a desktop machine and execute them on your phone which is more convinient than typing commands on phone.
     ```bash
     # Install openSSH
