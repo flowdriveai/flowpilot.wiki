@@ -97,7 +97,7 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     ```
 
 ## Part 2 (Installing flowpilot apk on phone)
-- Downloadband install flowpilot apk from [releases](https://github.com/flowdriveai/flowpilot/releases). 
+- Download and install flowpilot apk from [releases](https://github.com/flowdriveai/flowpilot/releases). 
 - Enable `developer options` in your android phone for debugging.
 
 ## Part 3 (Setting up panda)
