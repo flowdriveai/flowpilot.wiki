@@ -171,7 +171,7 @@ These steps are tested on ubuntu.
     scons
     ```
 # Launching flowpilot
-Once everything is installed, run following command to launch flowpilot.
+Once everything is installed, run following command to launch flowpilot. Note: On android, termux window needs to be in foreground before running this script to launch the app. 
 ```bash
 ./launch_flowpilot.sh
 ```
