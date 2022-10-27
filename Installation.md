@@ -108,6 +108,7 @@ Setting up flowpilot will require you to have access to a desktop computer with 
 
 **If your phone is NOT rooted:**
  - You would need to flash panda from your PC from the panda folder provided in flowpilot. 
+ - Install [termux-api apk](https://f-droid.org/repo/com.termux.api_51.apk).
 
 # Installing on Desktop
 These steps are tested on ubuntu. 
