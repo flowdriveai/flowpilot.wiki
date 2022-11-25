@@ -48,6 +48,7 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     ```
 - Make proot default
     ```bash
+    echo 'termux-wake-lock' >> ~/.bashrc
     echo 'proot-distro login ubuntu' >> ~/.bashrc
     ```
 - Now finally login to proot
