@@ -1,6 +1,7 @@
 # Installation
-Flowpilot can be installed either on a snapdragon based android phone (non-rooted or rooted) or a desktop pc with Ubuntu 20.04 / 18.04. 
+Flowpilot can be installed either on an android phone (non-rooted or rooted) or a desktop pc with Ubuntu 20.04+. 
 In case of any issues, please report them in #installation-help channel of flowpilot [discord](https://discord.com/invite/APJaQR9nhz).
+
 # Installation for android:
 
 Setting up flowpilot will require you to have access to a desktop computer with linux/windows installed on it and a snapdragon based android phone. Installation consists of three parts:
@@ -9,8 +10,8 @@ Setting up flowpilot will require you to have access to a desktop computer with 
  - Part 3: Setting up panda.
 
 ## Part 1 (Setting up termux)
-- Install termux app from fdroid on android. [Download](https://f-droid.org/repo/com.termux_118.apk) and open termux.
-
+- Install termux app from fdroid on android. [download](https://f-droid.org/repo/com.termux_118.apk) and open termux.
+- Download and install [termux-api](https://f-droid.org/repo/com.termux.api_51.apk).
 - If further `pkg` commands error out: first make sure that date-time on your device is set correctly, secondly, try switching to a different termux repo by using `termux-change-repo` command. 
 
 - (Optional) SSH into device for a better experience. In termux shell, type. SSH will allow you to type commands on a desktop machine and execute them on your phone which is more convinient than typing commands on phone.
@@ -35,11 +36,13 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     # Now install openSSH on your desktop and ssh into your phone. 
     ssh -p 8022 username@ip-addr
     ``` 
-
+- Grant storage permissions
+    ```bash
+    termux-setup-storage
+    ```
 - Setup ubuntu proot in termux
     ```bash 
     pkg upgrade
-    termux-setup-storage
     pkg install proot-distro termux-api
     proot-distro install ubuntu
     ```
@@ -99,15 +102,23 @@ Setting up flowpilot will require you to have access to a desktop computer with 
     ```
 
 ## Part 2 (Installing flowpilot apk on phone)
-- Download and install flowpilot apk from [releases](https://drive.google.com/file/d/1xb98naQ-cgAhaDRBjWH6CbzPVAGnSCvy/view?usp=share_link). 
+- Download and install flowpilot apk from [releases](https://drive.google.com/file/d/1xb98naQ-cgAhaDRBjWH6CbzPVAGnSCvy/view?usp=share_link).
+- Open it once and grant necessary permission. 
+- Now, if using android 10+, long press the flowpilot app icon, click on `App info`, In App permissions section, click `storage/Files and media` and check `Allow management of all files`. Do the same for termux apk. 
 
 ## Part 3 (Setting up panda)
  **If your device is rooted:** 
- - you are already done and do not need to follow further steps.
+ - Technically, it's possible to flash panda directly from phone if root access is available.
+ - We are working on this, a guide should be up soon.
 
 **If your phone is NOT rooted:**
- - You would need to flash panda from your PC from the panda folder provided in flowpilot. 
- - Install [termux-api apk](https://f-droid.org/repo/com.termux.api_51.apk).
+ - You would need to flash panda from your PC running linux from the panda folder provided in flowpilot. 
+ - `git clone https://github.com/flowdriveai/flowpilot.git && cd flowpilot && git submodule update --init`
+ - `cd panda && ./board/get_sdk.sh`
+ - `pip install -r requirements.txt`
+ - `scons`
+ - Setup `udev rules`. follow [this](https://github.com/commaai/panda#python) guide.
+ - `./board/flash.sh`
 
 # Installing on Desktop
 These steps are tested on ubuntu. 
@@ -160,8 +171,10 @@ These steps are tested on ubuntu.
     pip install -e . -v
     scons
     ```
+ - For using gpu accelaration, install opencl drivers for your gpu and set `USE_GPU` flag to "1" in `launch_flowpilot.sh`
+
 # Launching flowpilot
-Once everything is installed, run following command to launch flowpilot. Note: On android, termux window needs to be in foreground before running this script to launch the app. 
+Once everything is installed, run following command to launch flowpilot. Note: On android, termux window needs to be in foreground before running this script to launch the app. If app dosen't launches automatically, you may open it manually only after running the launch script.  
 ```bash
 ./launch_flowpilot.sh
 ```
