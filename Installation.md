@@ -102,7 +102,7 @@ Installation consists of three parts:
     ```
 
 ## Part 2 (Installing flowpilot apk on phone)
-- Download and install flowpilot apk from [releases](https://drive.google.com/file/d/1xb98naQ-cgAhaDRBjWH6CbzPVAGnSCvy/view?usp=share_link).
+- Download and install flowpilot apk from [releases](https://github.com/flowdriveai/flowpilot/releases).
 - Open it once and grant necessary permission. 
 - Now, if using android 10+, long press the flowpilot app icon, click on `App info`, In App permissions section, click `storage/Files and media` and check `Allow management of all files`. Do the same for termux apk. 
 
