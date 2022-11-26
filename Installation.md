@@ -179,3 +179,6 @@ Once everything is installed, run following command to launch flowpilot. Note: O
 ```bash
 ./launch_flowpilot.sh
 ```
+
+# Up Next
+See [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
