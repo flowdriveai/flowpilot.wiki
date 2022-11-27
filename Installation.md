@@ -1,5 +1,5 @@
 # Installation
-Flowpilot can be installed either on an android phone (non-rooted or rooted) or a desktop pc with Ubuntu 20.04+. 
+Flowpilot can be installed either on an android phone (non-rooted or rooted) running either android 10, 11, 12 or a desktop pc with Ubuntu 20.04+. 
 In case of any issues, please report them in #installation-help channel of flowpilot [discord](https://discord.com/invite/APJaQR9nhz).
 
 # Installation for android:
