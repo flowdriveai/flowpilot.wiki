@@ -47,9 +47,11 @@ In case of any issues, please report them in #installation-help channel of flowp
 These steps are tested on ubuntu >= 20.04. 
 
 - Setup environment
-	```bash
-	sudo apt-get install -y wget
-	wget -q https://raw.githubusercontent.com/flowdriveai/flowpilot/master/scripts/flowpilot-setup-desktop.sh
+    ```bash
+    sudo apt-get install -y wget
+    wget -q https://raw.githubusercontent.com/flowdriveai/flowpilot/master/scripts/flowpilot-setup-desktop.sh
+    chmod +x flowpilot-setup-desktop.sh
+    ./flowpilot-setup-desktop.sh
     ```	
  - Build
     ```bash
