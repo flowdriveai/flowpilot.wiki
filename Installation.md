@@ -7,6 +7,10 @@ In case of any issues, please report them in #installation-help channel of flowp
 # Installation for android:
 ## Setting up flowpilot
 - [Download](https://f-droid.org/repo/com.termux_118.apk) and open termux.
+- Grant storage permissions
+    ```bash
+    termux-setup-storage
+    ```
 - If further `pkg` commands error out: first make sure that date-time on your device is set correctly, secondly, try switching to a different termux repo by using `termux-change-repo` command. 
     ```bash 
     pkg upgrade
