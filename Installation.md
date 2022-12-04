@@ -27,7 +27,7 @@ In case of any issues, please report them in #installation-help channel of flowp
 - Launch flowpilot by:
 	```bash
 	login-flowpilot or sudo login-flowpilot-root
-        source ~/.bashrc # required only for first time
+    source ~/.bashrc # required only for first time
 	cd flowpilot 
 	./launch_flowpilot.sh
 	```
