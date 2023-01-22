@@ -68,5 +68,13 @@ These steps are tested on ubuntu >= 20.04.
     ```
  - For using gpu accelaration, install opencl drivers for your gpu and set `USE_GPU` flag to "1" in `launch_flowpilot.sh`
 
+## Running on simulation (CARLA)
+ - Tested on carla 0.9.12. 
+ - Download [carla-py](https://drive.google.com/file/d/1XlpYjf698_9eJ4cCGZLIwReXj4QM_Ysb/view?usp=sharing), unzip and install with `pip install -e carla-py`. Make sure you are in the flowpilot env.
+ - It is recommended to run flowpilot with gpu accelaration because carla has high system requirements. 
+ - In launch sctipt, comment out or remove the `ROAD_CAMERA_SOURCE` variable to allow flowpilot to accept video from external camera source (carla in this case).
+ - In one terminal, launch flowpilot and in other, launch `python tool/sim/bridge.py`
+ - Once everything initializes, you can engage flowpilot to drive the car using `1` key. You can override the car using `WASD` and drive around manually. 
+
 # Up Next
 See [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
