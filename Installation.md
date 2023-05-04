@@ -90,4 +90,5 @@ These steps are tested on ubuntu >= 20.04.
 # Up Next
 - [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
 - [Wiring Guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car)
+- [Testing without hardware](https://github.com/flowdriveai/flowpilot/wiki/Testing-Without-Hardware)
 
