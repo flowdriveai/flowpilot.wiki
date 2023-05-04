@@ -1,13 +1,16 @@
 
 
 # Installation
-Flowpilot can be installed either on an android phone (non-rooted or rooted) running either android 10, 11, 12, (android 13 requires root) or a desktop pc with Ubuntu 20.04+. 
+Flowpilot can be installed either on an android phone (non-rooted or rooted) running either android 10, 11, 12, (android 13 requires root) or a desktop pc with Ubuntu >= 20.04. 
 In case of any issues, please report them in #installation-help channel of flowpilot [discord](https://discord.com/invite/APJaQR9nhz).
 
 # Installation for android:
+Flowpilot is not your typical android app. It has two components, the flowpilot app/apk and the terminal environment, which we will setup using another app called termux. The terminal environment should be properly functioning for the flowpilot app to even launch. If you don't know what a terminal is or are confused about termux, have a look at [this short overview](https://ivonblog.com/en-us/posts/how-to-use-termux).
+
 ## Setting up flowpilot
-- [Download](https://f-droid.org/repo/com.termux_118.apk) and open termux.
-- Grant storage permissions
+- The following steps will guide you to setup the terminal environment as well as the installing flowpilot apk.
+- Download termux apk from [this link](https://f-droid.org/repo/com.termux_118.apk) only and install it. Note that, the playstore or other versions will not work. 
+- Open termux app and grant storage permissions
     ```bash
     termux-setup-storage
     ```
@@ -16,28 +19,34 @@ In case of any issues, please report them in #installation-help channel of flowp
     pkg upgrade
     pkg install wget
     ```
-- Install flowpilot
+- Install flowpilot environment
     ```bash 
     wget -q https://raw.githubusercontent.com/flowdriveai/flowpilot/master/scripts/flowpilot-setup-env-android
     chmod +x flowpilot-setup-env-android
     ```
-- For **root** users, run `./flowpilot-setup-env-android --root` and login with `sudo login-flowpilot-root` after setup.
-- For **non-root** users, run `./flowpilot-setup-env-android` and login with `login-flowpilot` after setup.
-- After loging into your flowpilot environment, run `install-flowpilot-android` to start the main installation process.
+- For **root** users, run `./flowpilot-setup-env-android --root`.
+- For **non-root** users, run `./flowpilot-setup-env-android`.
+- What this process did is, naively saying, created a virtual machine where all the flowpilot stuff lives. You can login to this virtual environment using `sudo login-flowpilot-root` (for root users) and `login-flowpilot` for non root users.
+- After logging into your flowpilot environment, run `install-flowpilot-android` to start the main installation process.
 - Installation can take upto 30 minutes depending upon your internet connection.
+- <img src="https://user-images.githubusercontent.com/42907308/236118072-ef6313e0-2109-4e4d-9b9b-8e8354fc85c5.jpeg"  width="500">
+
+- On successful installation, the terminal will show you `Flowpilot successfully installed.` message. Otherwise if there was some error during installation, check your internet connection, search your issue through in repo, otherwise report it in our discord community. 
 - After installation completes, the flowpilot and termux-api apks could be found in `flowpilot/Downloads` directory (can be located from default android file manager). Install them.
-- Open flowpilot app once and grant necessary permissions. 
-- Now, if using android 10+, long press the flowpilot app icon, click on `App info`, In App permissions section, click `storage/Files and media` and check `Allow management of all files`.
-- Launch flowpilot by:
-	```bash
-	login-flowpilot or sudo login-flowpilot-root
-    source ~/.bashrc # required only for first time
-	cd flowpilot 
-	./launch_flowpilot.sh
-	```
-- If app dosen't launches automatically, you may open it manually only after running the launch script.  
+- Launch flowpilot by opening the flowpilot app. Once you grant it all the necessary permissions, you would see the termux  icon in the notification bar. This signifies the launching and starting up of the terminal environment. 
+- <img src="https://user-images.githubusercontent.com/42907308/236118549-5944c26a-f6a5-4d3c-b975-dcb8ff16d31c.jpeg"  width="500">
+- The app typically takes 1-2 minutes to boot completely. If its stuck at infinite boot, open termux, login to your flowpilot env and use `tmux attach -t flowpilot` command to attach to the terminal session running other flowpilot daemons and check for any error messages. 
+- If everything goes well, you will see the following screen
+<img src="https://user-images.githubusercontent.com/42907308/236119077-6bc2db9d-3d70-4026-b189-3c5ff28cdcee.jpeg"  width="700">
+
+- Congratulations! you have now successfully installed flowpilot on your android smartphone. 
+- Take a look at the [Up Next](https://github.com/flowdriveai/flowpilot/wiki/Installation#up-next) section.
 
 ## Setting up panda
+Panda is the piece of hardware that facilitates the communication between the device running flowpilot and your car. You can see the [wiring guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car) to see the connections and wiring diagrams.
+
+Different versions of flowpilot require different firmware versions to be flashed to panda. 
+
  **If your device is rooted:** 
  - Panda will automatically get flashed on launching flowpilot.
 
@@ -49,6 +58,8 @@ In case of any issues, please report them in #installation-help channel of flowp
  - `scons`
  - Setup `udev rules`. follow [this](https://github.com/commaai/panda#python) guide.
  - `./board/flash.sh`
+
+Using root is convenient since it automatically takes care of flashing and all and you won't have to care. For non-root, you will have to manually make sure that you flash panda from some other device with the exact git commit repo you would be using on your phone.
 
 # Installing on Desktop
 These steps are tested on ubuntu >= 20.04. 
@@ -77,4 +88,6 @@ These steps are tested on ubuntu >= 20.04.
  - Once everything initializes, you can engage flowpilot to drive the car using `1` key. You can override the car using `WASD` and drive around manually. 
 
 # Up Next
-See [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
+- [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
+- [Wiring Guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car)
+
