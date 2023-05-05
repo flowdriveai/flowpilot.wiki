@@ -90,7 +90,8 @@ These steps are tested on ubuntu >= 20.04.
 # Up Next
 - [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
 - [Wiring Guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car)
-- [Testing without hardware](https://github.com/flowdriveai/flowpilot/wiki/Testing-Without-Hardware)
-- [SSH into your device](https://github.com/flowdriveai/flowpilot/wiki/SSH-into-your-device)
+- [Testing Without Hardware](https://github.com/flowdriveai/flowpilot/wiki/Testing-Without-Hardware)
+- [SSH Into Your Device](https://github.com/flowdriveai/flowpilot/wiki/SSH-into-your-device)
 - [Performance Tuning](https://github.com/flowdriveai/flowpilot/wiki/Performance-tuning)
+- [Visualizing Logs](https://github.com/flowdriveai/flowpilot/wiki/Visualizing-logs)
 
