@@ -1,0 +1,2 @@
+- OnePlus 6T (F2, premium, non-premium)
+- Google pixel 3 (F2, premium, non-premium)
