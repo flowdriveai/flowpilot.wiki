@@ -7,3 +7,4 @@ Welcome to the flowpilot wiki!
 - [SSH Into Your Device](https://github.com/flowdriveai/flowpilot/wiki/SSH-into-your-device)
 - [Performance Tuning](https://github.com/flowdriveai/flowpilot/wiki/Performance-tuning)
 - [Visualizing Logs](https://github.com/flowdriveai/flowpilot/wiki/Visualizing-logs)
+- [F3](https://github.com/flowdriveai/flowpilot/wiki/F3)
