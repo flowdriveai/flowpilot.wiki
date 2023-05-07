@@ -8,7 +8,7 @@ F3 **requires wide camera angle stream** to perform best. It is also more comput
 
 You can enble `F3` by enabling the toggle in setting.
 
-<img src="https://user-images.githubusercontent.com/42907308/236692592-3bcdc2b6-57ae-4bff-8454-221c8957b635.png"  width="700">
+<img src="https://user-images.githubusercontent.com/42907308/236692771-69b21c17-0567-411e-80ca-71e3d5335776.png"  width="700">
 
 **This requires full reboot of the app including termux side**
 
