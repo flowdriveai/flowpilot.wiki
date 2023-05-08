@@ -78,6 +78,20 @@ These steps are tested on ubuntu >= 20.04.
     scons
     ```
  - For using gpu accelaration, install opencl drivers for your gpu and set `USE_GPU` flag to "1" in `launch_flowpilot.sh`
+ - In case flowpilot fails to use GPU (your gpu could be unsupported or your system dosent has/ or has outdated openCL drivers), it can show undefined behaviour like app crash or can get stuck at infinite oading screen.
+
+## Setting up cameras for flowpilot Desktop
+
+Flowpilot desktop version internally uses OpenCV to get access to external cameras. By default, it's using a sample pre recorded video. On attaching a camera to PC, handles like `/dev/video0` become available. To use camera stream instead of pre-recorded video, edit `launch_flowpilot.sh` and replace `ROAD_CAMERA_SOURCE` with your video handle (for eg: `/dev/video0`). 
+
+You can verify that the camera is working and is indeed the correct one if multiple cameras are there, use `ffplay` to verify the camera stream.
+
+```
+sudo apt install ffmpeg
+ffplay /dev/video0
+```
+
+In case flowpilot fails to open camera, it can show undefined behaviour like app crash or can get stuck at infinite loading screen.
 
 ## Running on simulation (CARLA)
  - Tested on carla 0.9.12. 
