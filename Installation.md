@@ -102,6 +102,7 @@ In case flowpilot fails to open camera, it can show undefined behaviour like app
  - Once everything initializes, you can engage flowpilot to drive the car using `1` key. You can override the car using `WASD` and drive around manually. 
 
 # Up Next
+- [Preparing For First Drive](https://github.com/flowdriveai/flowpilot/wiki/Preparing-For-First-Drive)
 - [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
 - [Wiring Guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car)
 - [Testing Without Hardware](https://github.com/flowdriveai/flowpilot/wiki/Testing-Without-Hardware)
