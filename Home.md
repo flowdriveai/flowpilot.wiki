@@ -1,6 +1,7 @@
 Welcome to the flowpilot wiki!
 
 - [Installation](https://github.com/flowdriveai/flowpilot/wiki/Installation)
+- [Preparing For First Drive](https://github.com/flowdriveai/flowpilot/wiki/Preparing-For-First-Drive)
 - [FAQs](https://github.com/flowdriveai/flowpilot/wiki/FAQs)
 - [Wiring Guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car)
 - [Testing Without Hardware](https://github.com/flowdriveai/flowpilot/wiki/Testing-Without-Hardware)
