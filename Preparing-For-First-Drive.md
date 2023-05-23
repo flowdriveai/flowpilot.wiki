@@ -36,6 +36,6 @@ If the calibrations are correct, the lane lines should match the actual lines in
 
 ![image](https://github.com/flowdriveai/flowpilot/assets/42907308/5b245e2f-9f81-44a2-be2c-6b5601052663)
 
-*Do not expect the drivnig performance to be good at all if calibration is off*. f thecalibration is off for some reason, you can go to settings -> reset intrinsic /extrinsic calibrations to re calibrate. 
+*Do not expect the drivnig performance to be good at all if calibration is off*. If the calibration is off for some reason, you can go to settings -> reset intrinsic /extrinsic calibrations to re calibrate. 
 
 
