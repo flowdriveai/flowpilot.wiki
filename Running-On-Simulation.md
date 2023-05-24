@@ -2,7 +2,7 @@
 <img src="https://github.com/flowdriveai/flowpilot/assets/42907308/e706d0cf-6846-444d-8941-4c7c9df4ec95"  width="700">
 
 ## Following steps will help you get carla simulation - flowpilot integration up and running:
- - Install flowpilot desktop. Follow [this guide](https://github.com/flowdriveai/flowpilot/wiki/Installation/_edit#installing-on-desktop). 
+ - Install flowpilot desktop. Follow [this guide](https://github.com/flowdriveai/flowpilot/wiki/Installation). 
  - Tested on carla 0.9.12. Download binary from [here](https://github.com/carla-simulator/carla/releases/tag/0.9.12).
  - Download [carla-py](https://drive.google.com/file/d/1XlpYjf698_9eJ4cCGZLIwReXj4QM_Ysb/view?usp=sharing), unzip and install with `pip install -e carla-py`. Make sure you are in the flowpilot env.
  - It is recommended to run flowpilot with gpu accelaration because carla has high system requirements. 
