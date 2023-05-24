@@ -94,12 +94,7 @@ ffplay /dev/video0
 In case flowpilot fails to open camera, it can show undefined behaviour like app crash or can get stuck at infinite loading screen.
 
 ## Running on simulation (CARLA)
- - Tested on carla 0.9.12. 
- - Download [carla-py](https://drive.google.com/file/d/1XlpYjf698_9eJ4cCGZLIwReXj4QM_Ysb/view?usp=sharing), unzip and install with `pip install -e carla-py`. Make sure you are in the flowpilot env.
- - It is recommended to run flowpilot with gpu accelaration because carla has high system requirements. 
- - In launch sctipt, comment out or remove the `ROAD_CAMERA_SOURCE` variable to allow flowpilot to accept video from external camera source (carla in this case).
- - In one terminal, launch flowpilot and in other, launch `python tool/sim/bridge.py`
- - Once everything initializes, you can engage flowpilot to drive the car using `1` key. You can override the car using `WASD` and drive around manually. 
+See the [simulation wiki](https://github.com/flowdriveai/flowpilot/wiki/Running-On-Simulation)
 
 # Up Next
 - [Preparing For First Drive](https://github.com/flowdriveai/flowpilot/wiki/Preparing-For-First-Drive)
