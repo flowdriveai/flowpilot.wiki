@@ -42,6 +42,9 @@ Flowpilot is not your typical android app. It has two components, the flowpilot 
 - Congratulations! you have now successfully installed flowpilot on your android smartphone. 
 - Take a look at the [Up Next](https://github.com/flowdriveai/flowpilot/wiki/Installation#up-next) section.
 
+## Android Auto Boot
+Flowpilot can be set as the default android launcher for andorid. This will start flowpilot when phone boots. This is a good option if you plan to have a dedicated flowpilot device. 
+
 ## Setting up panda
 Panda is the piece of hardware that facilitates the communication between the device running flowpilot and your car. You can see the [wiring guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car) to see the connections and wiring diagrams.
 
