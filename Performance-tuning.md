@@ -6,6 +6,8 @@ SNPE (Snapdragon Neural Processing Engine) can give a massive performance boost 
 ## Using GPU on Desktop
 Flowpilot uses OpenCL for gpu acceleration. It's recommended to enable gpu acceleration for smooth drives and prevent overheating. Check [this](https://support.zivid.com/en/v2.5/getting-started/software-installation/gpu/install-opencl-drivers-ubuntu.html) guide for installing OpenCL drivers for intel, nvidia and AMD GPUs. Now set USE_GPU="1" flag in launch_flowpilot.sh
 
+GPU Ranking by OpenCL Tests with Geekbench: https://browser.geekbench.com/opencl-benchmarks
+
 ## Free up resources
 Turn on airplane mode, shut down all background apps.
 
