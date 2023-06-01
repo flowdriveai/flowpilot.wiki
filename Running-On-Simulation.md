@@ -1,6 +1,8 @@
 
 <img src="https://github.com/flowdriveai/flowpilot/assets/42907308/e706d0cf-6846-444d-8941-4c7c9df4ec95"  width="700">
 
+**Note:** while flowpilot dosen't requires very high system requirements, CARLA is very resource intensive and running both of them in parallel will sometimes cause crashes due to high memory usage. Try this only if you have atleast a good gpu. GTX 1050 gpu is verified to work ok with this, less powerful gpus will also most probably work. 
+
 ## Following steps will help you get carla simulation - flowpilot integration up and running:
  - Install flowpilot desktop. Follow [this guide](https://github.com/flowdriveai/flowpilot/wiki/Installation). 
  - Tested on carla 0.9.12. Download binary from [here](https://github.com/carla-simulator/carla/releases/tag/0.9.12).
