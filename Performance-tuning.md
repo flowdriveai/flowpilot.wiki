@@ -8,6 +8,8 @@ Flowpilot uses OpenCL for gpu acceleration. It's recommended to enable gpu accel
 
 GPU Ranking by OpenCL Tests with Geekbench: https://browser.geekbench.com/opencl-benchmarks
 
+User Paper#7373 stated that their Laptop running an Intel HD 520 (score of 4080) was able to run F2; for further reference, F2 will also run on an OP6T and only scores 2023.
+
 ## Free up resources
 Turn on airplane mode, shut down all background apps.
 
