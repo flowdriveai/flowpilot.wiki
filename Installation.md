@@ -8,36 +8,65 @@ In case of any issues, please open an issue on this repo.
 Flowpilot is not your typical android app. It has two components, the flowpilot app/apk and the terminal environment, which we will setup using another app called termux. The terminal environment should be properly functioning for the flowpilot app to even launch. If you don't know what a terminal is or are confused about termux, have a look at [this short overview](https://ivonblog.com/en-us/posts/how-to-use-termux).
 
 ## Setting up flowpilot
-- The following steps will guide you to setup the terminal environment as well as the installing flowpilot apk.
-- Download termux apk from [this link](https://f-droid.org/repo/com.termux_118.apk) only and install it. Note that, the playstore or other versions will not work. 
-- Open termux app and grant storage permissions
+> :information_source:
+> The following steps will guide you to setup the terminal environment as well as the installing flowpilot apk.repo by using `termux-change-repo` command. 
+1. Download termux apk from [this link](https://f-droid.org/repo/com.termux_118.apk) only and install it. Note that, the playstore or other versions will not work. 
+1. Open termux app and grant storage permissions
     ```bash
     termux-setup-storage
     ```
-- If further `pkg` commands error out: first make sure that date-time on your device is set correctly, secondly, try switching to a different termux repo by using `termux-change-repo` command. 
+
+    > :information_source: If `pkg` commands error out: 
+    >  1. Make sure that date-time on your device is set correctly, 
+    >  1. Try switching to a different termux repo by using `termux-change-repo` command. 
+1. Upgrade packages
     ```bash 
     pkg upgrade
+    ```
+1. Install wget
+    ```bash 
     pkg install wget
     ```
-- Install flowpilot environment
+1. Install flowpilot environment
     ```bash 
     wget -q https://raw.githubusercontent.com/flowdriveai/flowpilot/master/scripts/flowpilot-setup-env-android
+    ```
+1. Make flowpilot-setup-env-android executable
+    ```bash 
     chmod +x flowpilot-setup-env-android
     ```
-- For **root** users, run `./flowpilot-setup-env-android --root`.
-- For **non-root** users, run `./flowpilot-setup-env-android`.
-- What this process did is, naively saying, created a virtual machine where all the flowpilot stuff lives. You can login to this virtual environment using `sudo login-flowpilot-root` (for root users) and `login-flowpilot` for non root users.
-- After logging into your flowpilot environment, run `install-flowpilot-android` to start the main installation process.
-- Installation can take upto 30 minutes depending upon your internet connection.
-- <img src="https://user-images.githubusercontent.com/42907308/236118072-ef6313e0-2109-4e4d-9b9b-8e8354fc85c5.jpeg"  width="500">
+1. Run flowpilot-setup-env-android
+    - 💡 For **root** users, run `./flowpilot-setup-env-android --root`.
+    - For **non-root** users, run `./flowpilot-setup-env-android`.
+    > What this process did is, naively saying, created a virtual machine where all the flowpilot stuff lives. 
+1. Login to this virtual environment using:
+    - 💡 For **root** users, run `sudo login-flowpilot-root`
+    - For **non-root** users, run `login-flowpilot`
+1. After logging into your flowpilot environment, run `install-flowpilot-android` to start the main installation process.
+    - :information_source: Installation can take upto 30 minutes depending upon your internet connection.
 
-- On successful installation, the terminal will show you `Flowpilot successfully installed.` message. Otherwise if there was some error during installation, check your internet connection, search your issue through in repo, otherwise report it in our discord community. 
-- After installation completes, the flowpilot and termux-api apks could be found in `flowpilot/Downloads` directory (can be located from default android file manager). Install them.
-- Launch flowpilot by opening the flowpilot app. Once you grant it all the necessary permissions, you would see the termux  icon in the notification bar. This signifies the launching and starting up of the terminal environment. 
-- <img src="https://user-images.githubusercontent.com/42907308/236118549-5944c26a-f6a5-4d3c-b975-dcb8ff16d31c.jpeg"  width="500">
-- The app typically takes 1-2 minutes to boot completely. If its stuck at infinite boot, open termux, login to your flowpilot env and use `tmux attach -t flowpilot` command to attach to the terminal session running other flowpilot daemons and check for any error messages. 
-- If everything goes well, you will see the following screen
-<img src="https://user-images.githubusercontent.com/42907308/236119077-6bc2db9d-3d70-4026-b189-3c5ff28cdcee.jpeg"  width="700">
+       <img src="https://user-images.githubusercontent.com/42907308/236118072-ef6313e0-2109-4e4d-9b9b-8e8354fc85c5.jpeg"  width="500">
+
+       ✔️ On successful installation, the terminal will show you `Flowpilot successfully installed.` message. 
+
+       ❗ Otherwise if there was some error during installation
+       1. Check your internet connection
+       1. Search your issue in the repo
+       1. Report it in our discord community. 
+
+1. After installation completes, install the flowpilot and termux-api apks 
+   >  :information_source: 
+   >  they can be found in `flowpilot/Downloads` directory can be located from default android file manager. 
+1. Launch flowpilot by opening the flowpilot app. Once you grant it all the necessary permissions, you would see the termux  icon in the notification bar. This signifies the launching and starting up of the terminal environment. 
+
+      <img src="https://user-images.githubusercontent.com/42907308/236118549-5944c26a-f6a5-4d3c-b975-dcb8ff16d31c.jpeg"  width="500">
+
+   >  :information_source: The app typically takes 1-2 minutes to boot completely. 
+   >  1. If its stuck at infinite boot, open termux, login to your flowpilot env and use `tmux attach -t flowpilot` command to attach to the terminal session running other flowpilot daemons and check for any error messages. 
+
+1. If everything goes well, you will see the following screen
+
+      <img src="https://user-images.githubusercontent.com/42907308/236119077-6bc2db9d-3d70-4026-b189-3c5ff28cdcee.jpeg"  width="700">
 
 - Congratulations! you have now successfully installed flowpilot on your android smartphone. 
 - Take a look at the [Up Next](https://github.com/flowdriveai/flowpilot/wiki/Installation#up-next) section.
