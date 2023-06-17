@@ -9,7 +9,8 @@ Flowpilot is not your typical android app. It has two components, the flowpilot 
 
 ## Setting up flowpilot
 > :information_source:
-> The following steps will guide you to setup the terminal environment as well as the installing flowpilot apk.repo by using `termux-change-repo` command. 
+> The following steps will guide you to setup the terminal environment as well as the installing flowpilot.
+
 1. Download termux apk from [this link](https://f-droid.org/repo/com.termux_118.apk) only and install it. Note that, the playstore or other versions will not work. 
 1. Open termux app and grant storage permissions
     ```bash
