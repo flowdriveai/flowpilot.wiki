@@ -1,8 +1,15 @@
-
-
 # Installation
-Flowpilot can be installed either on an android phone (non-rooted or rooted) running either android 10, 11, 12, (android 13 requires root) or a desktop pc with Ubuntu >= 20.04. 
-In case of any issues, please open an issue on this repo.
+Flowpilot can be installed on:
+* Android phone
+  * Non-rooted running
+    * Android 10
+    * Android 11
+    * Android 12
+  * Rooted running 
+    * Android 13+ requires root 
+* Desktop pc with Ubuntu >= 20.04. 
+
+ℹ️ For issues, please open an issue on this repo.
 
 # Installation for android:
 Flowpilot is not your typical android app. It has two components, the flowpilot app/apk and the terminal environment, which we will setup using another app called termux. The terminal environment should be properly functioning for the flowpilot app to even launch. If you don't know what a terminal is or are confused about termux, have a look at [this short overview](https://ivonblog.com/en-us/posts/how-to-use-termux).
