@@ -1,2 +1,3 @@
 - OnePlus 6T (F2, premium, non-premium)
 - Google pixel 3 (F2, premium, non-premium)
+    - [Fix for OpenCL for Magisk rooted Pixel 3XL](https://github.com/reekotubbs/Pixel_OpenCL_Fix/tree/master)
