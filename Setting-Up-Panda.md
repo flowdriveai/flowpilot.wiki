@@ -11,6 +11,7 @@ SUBSYSTEM=="usb", ATTRS{idVendor}=="bbaa", ATTRS{idProduct}=="ddee", MODE="0666"
 EOF
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
+No extra step is required. The flashing process will automatically be taken care of after launching flowpilot. 
 
 ## Android:
 
