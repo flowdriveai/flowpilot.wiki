@@ -83,23 +83,7 @@ Flowpilot is not your typical android app. It has two components, the flowpilot 
 Flowpilot can be set as the default android launcher for andorid. This will start flowpilot when phone boots. This is a good option if you plan to have a dedicated flowpilot device. 
 
 ## Setting up panda
-Panda is the piece of hardware that facilitates the communication between the device running flowpilot and your car. You can see the [wiring guide](https://github.com/flowdriveai/flowpilot/wiki/Connecting-to-Car) to see the connections and wiring diagrams.
-
-Different versions of flowpilot require different firmware versions to be flashed to panda. 
-
- **If your device is rooted:** 
- - Panda will automatically get flashed on launching flowpilot.
-
-**If your device is NOT rooted:**
- - You would need to flash panda from your PC running linux from the panda folder provided in flowpilot. 
- - `git clone https://github.com/flowdriveai/flowpilot.git && cd flowpilot && git submodule update --init`
- - `cd panda && ./board/get_sdk.sh`
- - `pip install -r requirements.txt`
- - `scons`
- - Setup `udev rules`. follow [this](https://github.com/commaai/panda#python) guide.
- - `./board/flash.sh`
-
-Using root is convenient since it automatically takes care of flashing and all and you won't have to care. For non-root, you will have to manually make sure that you flash panda from some other device with the exact git commit repo you would be using on your phone.
+Panda is the piece of hardware that facilitates the communication between the device running flowpilot and your car. Follow the [panda wiki](https://github.com/flowdriveai/flowpilot/wiki/Setting-Up-Panda)
 
 # Installing on Desktop
 These steps are tested on ubuntu >= 20.04. 
