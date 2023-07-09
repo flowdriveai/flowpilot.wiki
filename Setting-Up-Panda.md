@@ -26,7 +26,7 @@ Different versions of flowpilot require different firmware versions to be flashe
  - `cd panda && ./board/get_sdk.sh`
  - `pip install -r requirements.txt`
  - `scons`
- - Setup `udev rules`. follow [this](https://github.com/commaai/panda#python) guide.
+ - Setup [udev rules](https://github.com/flowdriveai/flowpilot/wiki/Setting-Up-Panda#desktop).
  - `./board/flash.sh`
 
 Using root is convenient since it automatically takes care of flashing and all and you won't have to care. For non-root, you will have to manually make sure that you flash panda from some other device with the exact git commit repo you would be using on your phone.
