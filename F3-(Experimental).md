@@ -30,7 +30,7 @@ The flowpilot app should now be able to access the wide angle camera.
 
 <img src="https://user-images.githubusercontent.com/42907308/236691390-09d7edad-6ae2-4340-b754-9d0d4951f0e3.png"  width="700">
 
-pc: Paper#7373
+pc: paperboypaddy
 
 ## Is flowpilot crashing or stuck at loading or still opening wrong camera after enabling f3 ?
 
