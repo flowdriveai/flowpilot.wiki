@@ -36,7 +36,7 @@ pc: paperboypaddy
 
 Sometimes, the vendor puts in wrong camera characteristics. Flowpilot internally checks these characteristics to determine the camera with lowest focal length. If these charachteristics are wrong or empty, flowpilot cannot determine which camera is wide angled and can end up choosing wrong camera. 
 
-In that case, Download the `Open Camera` app from playstore, Open the app and see if it has access to other cameras. cycle through camera, if opencamera still cannot access the wide angle cam even after the patch, you could be out of luck. This happens in some devices. 
+In that case, Download the [Open Camera](https://play.google.com/store/apps/details?id=net.sourceforge.opencamera) app from playstore, Open the app and see if it has access to other cameras. cycle through camera, if opencamera still cannot access the wide angle cam even after the patch, you could be out of luck. This happens in some devices. 
 
 <img src="https://user-images.githubusercontent.com/42907308/236692149-ce710fb2-7b32-4ecf-b266-ada3ca362eca.png"  width="200">
 
