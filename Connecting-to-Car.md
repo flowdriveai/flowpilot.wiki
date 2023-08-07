@@ -8,3 +8,7 @@ You can either use black / red panda or white / grey panda. Both require differe
 ## White / Grey Panda
 
 ![Car harness to camera (2)](https://user-images.githubusercontent.com/42907308/192860619-497a3197-9b09-41c9-954a-452cf8d00b2f.png)
+
+## PC / Laptop with Black / Red Panda
+
+![Flowpilot-PC-Laptop](https://github.com/flowdriveai/flowpilot/assets/70859798/575bb274-224d-4783-8211-ed76b8523564)
