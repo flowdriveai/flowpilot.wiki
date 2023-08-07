@@ -11,4 +11,4 @@ You can either use black / red panda or white / grey panda. Both require differe
 
 ## PC / Laptop with Black / Red Panda
 
-![Flowpilot-PC-Laptop](https://github.com/flowdriveai/flowpilot/assets/70859798/575bb274-224d-4783-8211-ed76b8523564)
+![Comma Thumbnails](https://github.com/flowdriveai/flowpilot/assets/70859798/3bba1f9a-9e1b-4bd0-aec9-eeecaf244021)
